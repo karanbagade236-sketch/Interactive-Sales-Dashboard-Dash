@@ -89,7 +89,9 @@ The main objective of this project is to develop an interactive dashboard that h
 
 ## 👨‍💻 Author
 
-Developed as a Python Data Visualization project.
+**Karan N B**
+
+Computer Science and Engineering Student
 
 ## 📜 License
 
