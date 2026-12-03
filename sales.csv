@@ -1,0 +1,301 @@
+Order Date,Category,Product Name,Region,Sales,Quantity Sold,Profit
+2025-01-03,Clothing,T-Shirt,West,89.07,4,25.07
+2025-01-03,Furniture,Chair,South,477.25,5,90.32
+2025-01-04,Electronics,Laptop,North,3924.74,5,-4.56
+2025-01-05,Groceries,Cooking Oil,West,67.1,7,20.07
+2025-01-06,Electronics,Smartphone,East,2218.55,5,536.75
+2025-01-07,Furniture,Bookshelf,North,1338.76,10,102.51
+2025-01-09,Clothing,Jacket,North,702.62,9,75.34
+2025-01-09,Electronics,Smartphone,North,3240.61,7,368.84
+2025-01-11,Electronics,Headphones,North,629.03,9,137.76
+2025-01-13,Electronics,Headphones,North,525.65,8,152.75
+2025-01-13,Furniture,Chair,East,394.75,4,91.49
+2025-01-17,Clothing,Jeans,North,136.59,3,30.39
+2025-01-18,Furniture,Bookshelf,South,1172.33,10,28.29
+2025-01-18,Electronics,Headphones,South,173.26,3,20.16
+2025-01-20,Groceries,Rice,North,13.17,1,0.41
+2025-01-20,Electronics,Laptop,East,5230.14,7,1289.87
+2025-01-21,Clothing,T-Shirt,South,154.21,8,45.7
+2025-01-21,Clothing,Jacket,South,177.78,2,9.68
+2025-01-21,Electronics,Laptop,West,9459.74,10,568.88
+2025-01-22,Electronics,Laptop,West,1522.95,2,9.13
+2025-01-24,Furniture,Desk,East,532.5,3,151.14
+2025-01-24,Groceries,Cooking Oil,East,71.43,8,-0.08
+2025-01-25,Clothing,Jacket,East,533.16,7,2.36
+2025-01-27,Furniture,Desk,East,159.04,1,12.25
+2025-01-28,Electronics,Headphones,South,281.3,4,82.93
+2025-02-03,Clothing,Jacket,North,394.87,5,108.65
+2025-02-03,Electronics,Headphones,West,266.16,4,-9.61
+2025-02-04,Furniture,Desk,South,1059.94,6,139.01
+2025-02-04,Groceries,Rice,West,131.07,8,2.18
+2025-02-05,Clothing,Jeans,East,100.52,2,21.09
+2025-02-06,Clothing,Jeans,West,100.24,2,7.95
+2025-02-06,Electronics,Headphones,North,520.44,8,129.3
+2025-02-07,Electronics,Smartphone,South,2943.48,6,-34.6
+2025-02-07,Furniture,Desk,East,1698.67,9,204.41
+2025-02-07,Groceries,Cooking Oil,East,114.88,10,-2.8
+2025-02-08,Electronics,Laptop,West,1748.47,2,325.78
+2025-02-09,Groceries,Coffee,North,10.53,1,1.03
+2025-02-09,Furniture,Desk,West,756.66,4,45.37
+2025-02-10,Furniture,Bookshelf,North,920.53,9,217.23
+2025-02-11,Clothing,T-Shirt,North,214.14,10,-6.14
+2025-02-18,Electronics,Headphones,South,242.72,4,29.1
+2025-02-19,Clothing,T-Shirt,South,102.76,6,14.78
+2025-02-21,Furniture,Bookshelf,East,511.34,4,10.87
+2025-02-22,Furniture,Desk,North,1247.54,7,255.97
+2025-02-24,Electronics,Smartphone,West,1405.53,3,58.59
+2025-02-26,Electronics,Laptop,West,5061.35,7,438.55
+2025-02-27,Groceries,Cooking Oil,North,17.3,2,5.19
+2025-02-28,Groceries,Rice,North,95.03,7,10.64
+2025-02-28,Electronics,Laptop,East,780.88,1,208.41
+2025-02-28,Electronics,Laptop,West,2478.41,3,293.63
+2025-03-01,Groceries,Cooking Oil,South,37.06,4,7.34
+2025-03-02,Electronics,Smartphone,East,4570.91,10,459.04
+2025-03-03,Electronics,Smartphone,South,4249.08,9,708.5
+2025-03-03,Electronics,Headphones,East,252.08,4,11.98
+2025-03-04,Furniture,Chair,East,493.03,6,18.41
+2025-03-04,Clothing,T-Shirt,West,22.36,1,5.62
+2025-03-06,Groceries,Cooking Oil,South,33.83,3,1.11
+2025-03-07,Furniture,Desk,West,1782.19,9,100.44
+2025-03-08,Clothing,Jeans,South,254.22,6,58.06
+2025-03-09,Electronics,Laptop,North,3840.17,5,1101.69
+2025-03-09,Groceries,Coffee,West,64.53,5,15.74
+2025-03-11,Electronics,Headphones,West,325.69,5,59.74
+2025-03-13,Furniture,Bookshelf,South,326.72,3,59.7
+2025-03-14,Groceries,Rice,South,48.19,3,3.19
+2025-03-14,Electronics,Headphones,North,433.94,7,97.74
+2025-03-15,Groceries,Cooking Oil,South,88.02,9,23.54
+2025-03-16,Furniture,Chair,North,321.91,4,-10.89
+2025-03-16,Groceries,Coffee,West,109.0,10,21.12
+2025-03-16,Furniture,Desk,South,1415.01,8,35.09
+2025-03-16,Furniture,Chair,South,173.66,2,-6.33
+2025-03-18,Furniture,Bookshelf,East,1047.5,9,307.34
+2025-03-20,Furniture,Desk,East,408.48,2,111.22
+2025-03-20,Groceries,Rice,East,126.03,8,37.27
+2025-03-23,Groceries,Cooking Oil,South,8.84,1,2.48
+2025-03-28,Clothing,T-Shirt,North,178.09,9,25.84
+2025-04-04,Electronics,Headphones,North,359.15,5,57.52
+2025-04-04,Furniture,Chair,South,928.96,10,196.73
+2025-04-05,Electronics,Laptop,South,3093.35,4,-132.6
+2025-04-07,Furniture,Chair,East,795.81,8,10.86
+2025-04-08,Groceries,Rice,North,116.86,9,33.09
+2025-04-09,Furniture,Desk,North,1002.69,5,195.94
+2025-04-09,Furniture,Desk,North,968.04,5,233.47
+2025-04-09,Clothing,Jeans,West,144.47,3,41.6
+2025-04-09,Clothing,Jeans,East,314.37,8,15.72
+2025-04-13,Clothing,Jeans,East,167.74,4,20.12
+2025-04-13,Groceries,Coffee,West,13.59,1,0.74
+2025-04-14,Clothing,T-Shirt,North,136.12,7,19.05
+2025-04-14,Groceries,Cooking Oil,South,104.89,10,-2.16
+2025-04-15,Groceries,Rice,East,13.92,1,0.9
+2025-04-20,Groceries,Cooking Oil,North,33.06,3,8.99
+2025-04-21,Groceries,Cooking Oil,South,34.91,4,6.69
+2025-04-21,Furniture,Bookshelf,East,880.7,7,-22.78
+2025-04-21,Electronics,Smartphone,West,3173.98,8,908.63
+2025-04-22,Furniture,Chair,West,771.93,10,45.69
+2025-04-22,Furniture,Desk,West,774.1,4,115.69
+2025-04-23,Clothing,Jeans,East,91.73,2,2.41
+2025-04-23,Clothing,Jeans,North,353.26,7,54.55
+2025-04-23,Furniture,Bookshelf,South,213.96,2,6.62
+2025-04-25,Clothing,T-Shirt,South,85.28,4,10.32
+2025-04-27,Groceries,Coffee,North,111.66,10,27.7
+2025-05-01,Electronics,Laptop,South,3902.54,5,49.97
+2025-05-03,Clothing,Jacket,North,269.41,3,64.48
+2025-05-03,Furniture,Chair,West,882.69,10,207.42
+2025-05-03,Electronics,Laptop,South,2788.02,3,786.76
+2025-05-05,Furniture,Chair,West,91.44,1,17.75
+2025-05-06,Furniture,Desk,East,1022.02,6,-13.68
+2025-05-08,Electronics,Laptop,South,3159.94,4,-68.21
+2025-05-08,Electronics,Headphones,West,469.51,7,106.47
+2025-05-09,Groceries,Cooking Oil,East,85.43,9,16.74
+2025-05-10,Groceries,Coffee,North,66.48,5,19.71
+2025-05-10,Groceries,Cooking Oil,South,78.76,8,-3.46
+2025-05-10,Clothing,Jeans,West,483.61,10,72.17
+2025-05-11,Electronics,Laptop,South,7950.07,10,934.53
+2025-05-11,Groceries,Rice,East,129.29,10,13.09
+2025-05-14,Clothing,Jeans,North,471.76,10,130.58
+2025-05-15,Electronics,Laptop,North,4513.87,5,884.92
+2025-05-16,Groceries,Cooking Oil,East,37.67,4,5.78
+2025-05-16,Electronics,Laptop,East,826.67,1,158.13
+2025-05-16,Electronics,Smartphone,North,3183.21,8,-86.36
+2025-05-17,Electronics,Smartphone,West,2384.82,5,667.6
+2025-05-17,Furniture,Bookshelf,West,129.47,1,1.47
+2025-05-19,Electronics,Laptop,North,3871.15,4,939.08
+2025-05-24,Furniture,Chair,South,191.95,2,11.6
+2025-05-25,Clothing,T-Shirt,East,149.27,8,23.34
+2025-05-27,Groceries,Cooking Oil,North,74.92,8,21.04
+2025-06-03,Furniture,Bookshelf,South,1067.25,8,-39.95
+2025-06-08,Clothing,Jeans,North,345.91,9,32.1
+2025-06-09,Groceries,Cooking Oil,East,26.17,3,5.85
+2025-06-10,Furniture,Bookshelf,South,887.96,7,97.58
+2025-06-11,Clothing,T-Shirt,East,108.18,5,26.94
+2025-06-13,Groceries,Coffee,South,88.62,8,12.67
+2025-06-13,Groceries,Coffee,South,54.92,4,1.84
+2025-06-14,Furniture,Desk,South,1057.54,6,37.51
+2025-06-15,Electronics,Smartphone,East,2369.89,5,12.54
+2025-06-15,Groceries,Cooking Oil,East,27.59,3,4.78
+2025-06-17,Groceries,Cooking Oil,East,29.96,3,-1.11
+2025-06-17,Electronics,Headphones,East,578.33,9,-17.94
+2025-06-17,Groceries,Rice,East,44.98,3,9.03
+2025-06-18,Groceries,Cooking Oil,South,86.24,8,1.83
+2025-06-19,Groceries,Coffee,East,22.11,2,3.32
+2025-06-20,Furniture,Desk,South,1276.46,8,370.94
+2025-06-21,Furniture,Chair,North,176.43,2,-2.74
+2025-06-22,Clothing,T-Shirt,South,41.31,2,3.47
+2025-06-22,Electronics,Smartphone,West,2477.8,5,379.04
+2025-06-24,Electronics,Smartphone,South,907.01,2,99.7
+2025-06-25,Clothing,Jeans,West,403.1,9,26.75
+2025-06-25,Groceries,Rice,West,83.31,6,-0.79
+2025-06-26,Groceries,Rice,West,96.61,6,19.02
+2025-06-26,Groceries,Rice,North,84.08,5,-2.85
+2025-06-28,Groceries,Cooking Oil,West,22.11,2,5.49
+2025-07-01,Electronics,Headphones,North,550.19,9,96.38
+2025-07-01,Electronics,Headphones,North,271.05,4,43.1
+2025-07-03,Furniture,Desk,East,184.3,1,38.03
+2025-07-04,Furniture,Bookshelf,South,921.25,7,257.12
+2025-07-04,Furniture,Bookshelf,West,625.08,6,29.1
+2025-07-04,Clothing,Jeans,North,39.96,1,3.89
+2025-07-04,Clothing,T-Shirt,South,18.83,1,2.31
+2025-07-04,Furniture,Chair,North,273.26,3,62.71
+2025-07-08,Furniture,Chair,West,819.98,8,-0.6
+2025-07-09,Clothing,Jeans,North,99.01,2,16.38
+2025-07-11,Clothing,T-Shirt,North,130.44,6,4.34
+2025-07-12,Furniture,Chair,North,708.05,8,23.11
+2025-07-14,Electronics,Headphones,North,583.86,8,32.56
+2025-07-15,Groceries,Coffee,North,88.69,7,10.78
+2025-07-15,Furniture,Chair,East,538.13,7,74.15
+2025-07-17,Groceries,Coffee,South,72.29,6,-0.86
+2025-07-18,Furniture,Bookshelf,East,758.26,7,-2.84
+2025-07-20,Groceries,Rice,South,167.29,10,24.51
+2025-07-20,Clothing,T-Shirt,North,129.88,6,29.36
+2025-07-21,Furniture,Bookshelf,North,373.85,3,99.52
+2025-07-21,Groceries,Coffee,South,49.54,4,3.63
+2025-07-22,Furniture,Chair,North,587.38,7,86.98
+2025-07-23,Clothing,Jeans,West,346.07,8,97.69
+2025-07-26,Furniture,Chair,East,505.9,5,141.89
+2025-07-27,Furniture,Chair,South,293.25,3,6.4
+2025-08-03,Groceries,Coffee,North,65.99,6,14.7
+2025-08-03,Electronics,Smartphone,East,441.39,1,48.96
+2025-08-03,Furniture,Desk,North,1169.69,6,173.88
+2025-08-04,Groceries,Cooking Oil,West,74.4,7,7.16
+2025-08-05,Electronics,Laptop,North,2600.74,3,234.78
+2025-08-07,Electronics,Laptop,East,6814.74,7,-210.07
+2025-08-11,Furniture,Chair,East,251.63,3,54.56
+2025-08-11,Groceries,Coffee,West,93.08,8,19.12
+2025-08-11,Electronics,Headphones,South,535.01,9,51.86
+2025-08-12,Electronics,Laptop,South,1665.26,2,350.71
+2025-08-12,Groceries,Cooking Oil,North,11.41,1,1.83
+2025-08-14,Electronics,Headphones,East,595.83,9,109.93
+2025-08-14,Groceries,Cooking Oil,North,84.46,9,10.72
+2025-08-15,Electronics,Headphones,South,623.76,9,15.75
+2025-08-15,Clothing,T-Shirt,West,172.99,10,-3.71
+2025-08-16,Furniture,Desk,East,336.59,2,63.1
+2025-08-16,Clothing,T-Shirt,West,93.68,5,-0.75
+2025-08-16,Furniture,Bookshelf,North,577.37,5,1.98
+2025-08-17,Electronics,Smartphone,North,830.7,2,129.68
+2025-08-17,Groceries,Cooking Oil,North,77.94,8,1.98
+2025-08-18,Clothing,T-Shirt,East,141.37,7,4.32
+2025-08-18,Electronics,Smartphone,North,4130.31,10,413.81
+2025-08-20,Electronics,Smartphone,East,4025.25,10,-23.48
+2025-08-27,Electronics,Smartphone,East,1472.04,3,244.86
+2025-08-28,Clothing,T-Shirt,East,146.76,8,-1.78
+2025-09-02,Groceries,Coffee,West,121.96,10,27.7
+2025-09-02,Clothing,Jeans,West,446.71,10,1.25
+2025-09-05,Clothing,T-Shirt,North,55.61,3,0.6
+2025-09-05,Furniture,Chair,West,251.6,3,67.14
+2025-09-08,Electronics,Smartphone,West,901.23,2,9.37
+2025-09-09,Groceries,Rice,North,65.42,4,-0.1
+2025-09-10,Clothing,Jeans,West,515.4,10,57.51
+2025-09-10,Furniture,Chair,West,944.18,10,255.74
+2025-09-10,Groceries,Cooking Oil,West,92.96,9,7.19
+2025-09-11,Groceries,Coffee,North,103.89,10,17.75
+2025-09-15,Groceries,Rice,East,100.73,7,20.33
+2025-09-15,Furniture,Bookshelf,West,114.67,1,-2.76
+2025-09-15,Furniture,Bookshelf,East,644.61,6,-16.82
+2025-09-17,Groceries,Coffee,North,122.07,9,24.29
+2025-09-17,Clothing,Jacket,East,632.19,9,116.74
+2025-09-19,Clothing,Jacket,West,633.08,8,93.26
+2025-09-20,Electronics,Headphones,West,434.04,6,72.19
+2025-09-24,Furniture,Chair,South,853.35,9,42.2
+2025-09-25,Electronics,Smartphone,West,2034.18,5,50.79
+2025-09-26,Groceries,Rice,West,124.44,9,35.83
+2025-09-26,Clothing,T-Shirt,North,53.79,3,2.88
+2025-09-26,Clothing,Jacket,East,150.86,2,12.35
+2025-09-26,Clothing,T-Shirt,South,65.96,3,14.5
+2025-09-27,Clothing,Jeans,South,288.42,6,68.25
+2025-09-28,Electronics,Laptop,North,5607.5,6,-129.78
+2025-10-02,Clothing,Jacket,South,460.15,6,129.91
+2025-10-02,Electronics,Smartphone,East,1553.66,4,30.78
+2025-10-04,Furniture,Chair,East,498.06,6,89.64
+2025-10-05,Electronics,Laptop,North,8954.13,10,925.5
+2025-10-06,Clothing,T-Shirt,West,121.66,6,28.56
+2025-10-09,Furniture,Bookshelf,North,963.26,7,134.91
+2025-10-09,Groceries,Coffee,North,12.49,1,3.66
+2025-10-09,Groceries,Coffee,South,102.19,10,-2.28
+2025-10-10,Furniture,Desk,West,314.65,2,57.05
+2025-10-10,Clothing,Jacket,South,806.67,10,-8.94
+2025-10-12,Groceries,Cooking Oil,South,55.24,6,16.47
+2025-10-12,Groceries,Coffee,South,10.47,1,1.81
+2025-10-14,Electronics,Laptop,North,7584.64,8,2090.82
+2025-10-15,Furniture,Chair,West,529.79,6,47.69
+2025-10-17,Electronics,Laptop,South,6997.35,8,-309.62
+2025-10-17,Clothing,Jacket,North,161.13,2,12.28
+2025-10-19,Clothing,Jeans,West,267.9,7,19.69
+2025-10-20,Furniture,Chair,West,82.94,1,14.4
+2025-10-21,Clothing,Jeans,East,299.33,6,-9.96
+2025-10-25,Groceries,Cooking Oil,West,32.8,3,-0.92
+2025-10-26,Electronics,Smartphone,South,991.58,2,175.99
+2025-10-26,Furniture,Chair,East,761.49,8,59.83
+2025-10-27,Clothing,T-Shirt,South,112.52,5,12.98
+2025-10-27,Electronics,Headphones,South,397.52,7,63.94
+2025-10-28,Groceries,Rice,East,114.66,8,-4.03
+2025-11-04,Clothing,Jacket,South,261.15,3,33.44
+2025-11-04,Clothing,Jeans,South,454.9,9,-13.92
+2025-11-05,Electronics,Smartphone,East,1872.93,4,267.44
+2025-11-05,Groceries,Coffee,East,70.79,6,-1.63
+2025-11-06,Electronics,Headphones,East,200.37,3,30.7
+2025-11-07,Electronics,Laptop,East,5959.72,7,1718.43
+2025-11-08,Groceries,Rice,West,90.4,6,-1.16
+2025-11-10,Clothing,T-Shirt,West,183.81,8,20.84
+2025-11-10,Electronics,Smartphone,West,3327.75,8,-53.63
+2025-11-10,Furniture,Desk,West,785.81,4,149.1
+2025-11-10,Furniture,Bookshelf,East,765.26,6,109.05
+2025-11-12,Furniture,Chair,East,255.64,3,50.68
+2025-11-12,Clothing,T-Shirt,West,137.26,8,19.75
+2025-11-15,Electronics,Laptop,North,1675.54,2,443.24
+2025-11-15,Electronics,Headphones,South,58.33,1,5.57
+2025-11-16,Groceries,Rice,South,140.35,10,38.0
+2025-11-19,Electronics,Laptop,East,1468.19,2,256.21
+2025-11-21,Groceries,Coffee,North,104.66,10,30.39
+2025-11-21,Clothing,Jacket,East,579.84,7,-22.85
+2025-11-23,Clothing,Jacket,West,139.16,2,12.43
+2025-11-24,Furniture,Bookshelf,East,339.76,3,68.44
+2025-11-24,Groceries,Rice,East,49.23,3,13.63
+2025-11-24,Groceries,Coffee,South,55.49,5,-0.57
+2025-11-25,Groceries,Cooking Oil,East,78.68,7,-0.69
+2025-11-25,Groceries,Coffee,South,102.96,9,26.49
+2025-12-02,Clothing,T-Shirt,South,214.45,10,7.24
+2025-12-02,Clothing,T-Shirt,North,200.55,10,25.07
+2025-12-04,Clothing,T-Shirt,South,38.96,2,7.83
+2025-12-04,Clothing,Jacket,South,275.03,4,77.52
+2025-12-05,Clothing,Jacket,South,523.77,6,69.02
+2025-12-07,Groceries,Coffee,East,11.64,1,1.74
+2025-12-07,Electronics,Smartphone,West,2634.21,6,249.03
+2025-12-08,Furniture,Bookshelf,East,619.81,5,10.72
+2025-12-09,Furniture,Chair,North,630.8,7,137.23
+2025-12-09,Furniture,Bookshelf,East,877.63,8,210.44
+2025-12-09,Furniture,Bookshelf,East,132.5,1,13.36
+2025-12-10,Furniture,Bookshelf,West,1090.48,9,215.98
+2025-12-12,Clothing,Jeans,West,42.13,1,8.42
+2025-12-13,Furniture,Chair,East,947.69,10,78.56
+2025-12-16,Electronics,Headphones,West,189.55,3,52.55
+2025-12-18,Groceries,Cooking Oil,East,66.09,7,0.7
+2025-12-18,Groceries,Cooking Oil,East,10.62,1,1.4
+2025-12-18,Clothing,T-Shirt,East,134.67,7,39.78
+2025-12-19,Electronics,Smartphone,East,2840.78,6,832.25
+2025-12-20,Electronics,Headphones,West,468.6,8,79.74
+2025-12-21,Electronics,Laptop,West,4243.49,5,1098.3
+2025-12-23,Furniture,Chair,West,486.61,5,95.72
+2025-12-24,Furniture,Desk,East,1099.6,6,304.67
+2025-12-24,Furniture,Bookshelf,East,647.1,6,192.0
+2025-12-25,Electronics,Headphones,South,483.42,8,86.75
